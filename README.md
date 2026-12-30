@@ -19,6 +19,7 @@
 
 ### Featured Open-Source Projects / 精选开源项目
 
-> Curating and publishing my first batch of open-source projects here soon — stay tuned!
->
-> 正在整理首批开源工具并陆续发布，欢迎关注。
+- [**agent-workflow**](https://github.com/zhaoyun-plus/agent-workflow) — Autonomous implement-review-fix workflow orchestrator supporting Codex, Claude Code, Agy, OpenCode, and Reasonix (Git & SVN).
+  多执行器 AI 编程工作流编排器，提供带状态机、范围门禁与自动收敛的「实现-审查-修复」闭环（支持 Git 与 SVN）。
+- [**agent-session-manager**](https://github.com/zhaoyun-plus/agent-session-manager) — Local multi-engine AI coding session observatory for browsing, searching, favoriting, and resuming sessions across 5 engines.
+  本地多引擎 AI 会话观测中心，支持五引擎会话检索、收藏、工具排行与一键复制恢复命令。
